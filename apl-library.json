@@ -1,0 +1,20 @@
+{
+  "name": "cel_expr_python",
+  "package": "cel-expr-python",
+  "version": "1.0.0",
+  "title": "مكتبة cel_expr_python — مكتبة cel_expr_python للغة APL للغة APL",
+  "description": "مكتبة cel_expr_python للغة APL. كلمات عربية للغة APL تلف حزمة cel_expr_python.",
+  "entry": "cel_expr_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cel-expr-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cel_expr_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cel_expr_python"
+}
