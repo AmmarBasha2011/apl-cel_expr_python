@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة cel_expr_python للغة APL
 
 مكتبة cel_expr_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cel_expr_python`.
